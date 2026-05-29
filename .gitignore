@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# TypeScript compiled output
+dist/
+
+# esbuild compiled output (generated at runtime by client/server.ts on startup)
+client/script.js
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*

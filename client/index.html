@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Library App</h1>
+      <p class="subtitle">Powered by Nginx routing</p>
+    </header>
+
+    <main>
+      <!-- Books section — data comes from Books Service via Nginx /books -->
+      <section class="card">
+        <h2>Books <span class="route-badge">/books → :8000</span></h2>
+        <ul id="books-list">
+          <li class="loading">Loading...</li>
+        </ul>
+      </section>
+
+      <!-- Users section — data comes from User Service via Nginx /users -->
+      <section class="card">
+        <h2>Users <span class="route-badge">/users → :8001</span></h2>
+        <ul id="users-list">
+          <li class="loading">Loading...</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- script.js is compiled from script.ts by the server on startup -->
+    <script src="script.js"></script>
+  </body>
+</html>
